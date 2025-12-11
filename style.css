@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    width: 100%;
+}
+
+
+.background-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-image: url("images/Rectangle\ 1.png");
+    background-size: cover;
+    background-position: center;
+    z-index: -1; 
+    filter: brightness(0.7); 
+}
+
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    height: 100%;
+    width: 100%;
+}
+
+
+.left-section {
+    width: 60%;
+    display: flex;
+    justify-content:center;
+    align-items: start;
+    margin-top: 9rem;
+}
+
+
+.temperature-circle {
+    width: 250px;
+    height: 270px;
+    border-radius: 100%;
+    background-color:transparent ;
+    backdrop-filter: blur(6px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(245, 241, 241);
+}
+
+.temp-main {
+    font-size: 60px;
+    margin: 0;
+}
+
+.temp-range {
+    font-size: 30px;
+    margin: 1px 0;
+}
+
+.city-name {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+.right-section {
+    width: 40%;
+    background: transparent;
+    padding: 30px;
+    color: white;
+    backdrop-filter: blur(4px);
+    border-radius: 40px;
+    height:fit-content;
+    display: grid;
+    gap: 0.5rem;
+    
+}
+
+
+.day-item {
+    background-color: #d9d9d999;
+    display: flex;
+    justify-content: space-between;
+    
+    padding: 10px 10PX;
+    border: 8px transparent #d9d9d999;
+    border-radius: 60px;
+    margin-top: 10px;
+}
+
+
+/* ---- Barre de recherche ---- */
+
+.search-bar {
+   
+
+    display: flex;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 12px 20px;
+    border-radius: 40px;
+    backdrop-filter: blur(6px);
+    justify-self: flex-start;
+    margin: 5px;
+}
+
+.search-bar input {
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    width: 200px;
+    font-size: 16px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #8499E7;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-bar button:hover {
+    background-color: #6e85da;
+}
